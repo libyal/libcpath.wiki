@@ -2,7 +2,6 @@ libcpath is a library for cross-platform C path functions.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
